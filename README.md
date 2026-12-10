@@ -22,4 +22,4 @@ If you work in bioacoustics, crane ecology, or Central Flyway conservation and t
 
 ---
 
-Anima Audire, LLC Â· [Profile](https://github.com/RobotWhiteBread)
+Anima Audire, LLC · [Profile](https://github.com/RobotWhiteBread)
